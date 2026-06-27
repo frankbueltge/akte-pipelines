@@ -31,7 +31,12 @@ contains none.
 
 **The Protocol** — the minutes of the world. A deterministic daily register of ~13 global
 measurements (CO₂, sea ice, conflict, fires, refugees, …), written from templates, not from a
-language model. → [`protokoll/`](protokoll/)
+language model. The nightly Python pipeline lives in [`protokoll/`](protokoll/); the deterministic
+TypeScript renderer that turns each measurement into register prose lives in
+[`protokoll-render/`](protokoll-render/) (`agenda.ts`, `render.ts`, `befund.ts`) — its exact output
+strings are pinned under test (`render.test.ts`), so the wording can be audited and can never drift
+silently. The renderer is extracted from the website and depends on its Astro context, so it is
+shown for inspection rather than as a standalone runnable.
 
 **Counter-Measurement** (*Gegenmessung*) — instruments that measure what power leaves in the dark
 and make it checkable:
