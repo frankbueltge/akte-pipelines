@@ -1,11 +1,9 @@
-# akte-pipelines
+# lab-pipelines
 
 Source code of the measurement instruments behind **[frankbueltge.de](https://frankbueltge.de)** —
-the experiments of *Die Akte der Gegenwart* ("The File of the Present") by
-[Frank Bültge](https://frankbueltge.de).
+the experiments by [Frank Bültge](https://frankbueltge.de).
 
-These are **practice-based experiments** — attempts and first approaches on the way toward
-artistic research, not a finished work. The reason this code is public is the one principle the
+These are **practice-based experiments** — attempts and first approaches, not a finished work. The reason this code is public is the one principle the
 whole lab is built on: **make it verifiable.** Every measurement step should be open to
 inspection — *no claim without evidence, no AI output without verification.* You should be able to
 read exactly how a number on the site was produced, and reproduce or contest it.
@@ -79,4 +77,4 @@ back-dated record carrying today's readings would be a lie in the archive.
 - **Data** (committed JSON snapshots, reference datasets) — [CC BY 4.0](LICENSE-DATA.md)
 
 Upstream data sources keep their own terms; attribution and provenance are disclosed per
-instrument. If you build on a measurement, cite *Die Akte der Gegenwart / frankbueltge.de*.
+instrument. If you build on a measurement, cite *frankbueltge.de*.
