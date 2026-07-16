@@ -15,6 +15,8 @@ itself — presentation, drafts, design notes — stays separate. What lives her
 auditable method: how the world is measured each night. **The authoritative, current code is
 always `pipelines/` in the site repository; between exports this mirror can lag.** Last export:
 2026-07-05 (`00ae363`); the sync provenance of future exports is noted here at export time.
+Role, sync direction and correction authority are fixed in
+[ADR 0001](docs/ADR-0001-generated-mirror.md).
 
 ## How it works
 
