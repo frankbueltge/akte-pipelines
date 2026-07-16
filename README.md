@@ -8,18 +8,23 @@ whole lab is built on: **make it verifiable.** Every measurement step should be 
 inspection — *no claim without evidence, no AI output without verification.* You should be able to
 read exactly how a number on the site was produced, and reproduce or contest it.
 
-This repository is a **one-way export** of the `pipelines/` directory of the (private) website
-repository. The website itself — presentation, drafts, design notes — stays separate. What lives
-here is only the auditable method: how the world is measured each night.
+This repository is a **generated mirror**: a one-way, manually triggered export of the
+`pipelines/` directory of the (public) website repository,
+[frankbueltge/frankbueltge.de](https://github.com/frankbueltge/frankbueltge.de). The website
+itself — presentation, drafts, design notes — stays separate. What lives here is only the
+auditable method: how the world is measured each night. **The authoritative, current code is
+always `pipelines/` in the site repository; between exports this mirror can lag.** Last export:
+2026-07-05 (`00ae363`); the sync provenance of future exports is noted here at export time.
 
 ## How it works
 
 Each instrument is an independent Python pipeline that runs as a **nightly GitHub Actions
 workflow**. A run fetches its sources, computes its measurement, and commits a versioned JSON
 snapshot back into the site repository. **Git is the archive:** there is no live read from cloud
-services at request time, and committed daily records are never edited — corrections happen only
-in the presentation layer. Source failures are recorded honestly ("measurement omitted"), never
-silently bridged.
+services at request time. The daily record JSONs live **in the site repository, not here** — and
+there they are never edited after commit; a correction is a new, dated rendering in the
+presentation layer (the register rendering itself is versioned), never a silent overwrite.
+Source failures are recorded honestly ("measurement omitted"), never silently bridged.
 
 **Secrets are never stored here.** API keys are injected at runtime via GitHub Actions secrets
 (`${{ secrets.* }}`) and read from the environment; the repository history has been scanned and
