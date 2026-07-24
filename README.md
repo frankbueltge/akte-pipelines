@@ -80,8 +80,11 @@ back-dated record carrying today's readings would be a lie in the archive.
 
 ## Licensing
 
-- **Code** — [MIT](LICENSE)
-- **Data** (committed JSON snapshots, reference datasets) — [CC BY 4.0](LICENSE-DATA.md)
+- **Code** — [PolyForm Noncommercial 1.0.0](LICENSE.md)
+- **Data** (committed JSON snapshots, reference datasets) — [CC BY-NC-SA 4.0](LICENSE-DATA.md)
 
-Upstream data sources keep their own terms; attribution and provenance are disclosed per
-instrument. If you build on a measurement, cite *frankbueltge.de*.
+Noncommercial across the lab (decision of 2026-07-12); until 2026-07-24 this mirror still
+carried founding-era MIT/CC BY 4.0 grants — see the relicensing note in
+[LICENSE-DATA.md](LICENSE-DATA.md). Upstream data sources keep their own terms; attribution
+and provenance are disclosed per instrument. If you build on a measurement, cite
+*Frank Bültge — frankbueltge.de*.
