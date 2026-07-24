@@ -7,7 +7,7 @@ datasets produced by these pipelines — is licensed under the
 You are free to share and adapt the data for any purpose, including commercially, provided you give
 appropriate credit:
 
-> *Die Akte der Gegenwart* — Frank Bültge, frankbueltge.de
+> Frank Bültge — frankbueltge.de
 
 Full license text: <https://creativecommons.org/licenses/by/4.0/legalcode>
 
