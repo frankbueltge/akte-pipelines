@@ -80,11 +80,13 @@ back-dated record carrying today's readings would be a lie in the archive.
 
 ## Licensing
 
-- **Code** — [PolyForm Noncommercial 1.0.0](LICENSE.md)
-- **Data** (committed JSON snapshots, reference datasets) — [CC BY-NC-SA 4.0](LICENSE-DATA.md)
+- **Code** — [Apache 2.0](LICENSE.md)
+- **Data** (committed JSON snapshots, reference datasets) — [CC0 1.0](LICENSE-DATA.md)
 
-Noncommercial across the lab (decision of 2026-07-12); until 2026-07-24 this mirror still
-carried founding-era MIT/CC BY 4.0 grants — see the relicensing note in
-[LICENSE-DATA.md](LICENSE-DATA.md). Upstream data sources keep their own terms; attribution
+Open across the lab since 2026-07-26 — the noncommercial line of 2026-07-12 has been
+lifted, because the NC clause blocked exactly the reuse that gives this work reach and was
+never the instrument governing AI training (that reservation lives in the crawler policy).
+Copies obtained under the earlier licences keep their terms; see the relicensing notes in
+[LICENSE.md](LICENSE.md) and [LICENSE-DATA.md](LICENSE-DATA.md). Upstream data sources keep their own terms; attribution
 and provenance are disclosed per instrument. If you build on a measurement, cite
 *Frank Bültge — frankbueltge.de*.
